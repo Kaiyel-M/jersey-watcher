@@ -24439,7 +24439,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MANCHESTER_UNITED_2022-23_HOME_SHIRT_-_RONALDO_7.png?v=1763549083",
       "price": 80.0,
       "currency": "$",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2022,
       "home_away": "Domicile",
@@ -29706,7 +29706,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/200204-manchester-united-home-football-shirt-m-nike-7-ronaldo-ff307636-8350990.jpg?v=1790945438",
       "price": 135.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2002,
       "home_away": "Domicile",
@@ -32553,7 +32553,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_4106-Photoroom.jpg?v=1795031476",
       "price": 179.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2017,
       "home_away": "Third",
@@ -32951,7 +32951,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-11-29 09:21",
+  "updated": "2026-11-29 18:13",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -32962,8 +32962,8 @@
       "last_checked": "2026-11-29"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "ded2198a39c2a06a6438f2a0724b1b9cbddcd4eb",
-      "count": 28,
+      "sig": "bbf748755199216255d470624b97dd1c949cbeea",
+      "count": 29,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
       "last_change": "2026-11-29",
@@ -33002,11 +33002,11 @@
       "last_checked": "2026-11-29"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "34b75eed04c1df9a82d60d8fca2f2756cce176ff",
-      "count": 4,
+      "sig": "72cb13a906fdc30feeaf743ac8ecaf46cfc025a7",
+      "count": 3,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-11-28",
+      "last_change": "2026-11-29",
       "last_checked": "2026-11-29"
     }
   }
