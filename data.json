@@ -22569,7 +22569,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0823/7986/6459/files/2004-06ManchesterUnitedNikeHomeShirtRonaldo_7MintM3.jpg?v=1791365730",
       "price": 225.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2004,
       "home_away": "Domicile",
@@ -32951,7 +32951,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-11-30 00:16",
+  "updated": "2026-11-30 08:22",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -32962,7 +32962,7 @@
       "last_checked": "2026-11-30"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "23b7c60089a177f25dd2733ee14505a9a288b6e6",
+      "sig": "a5d239066bbcc85a7ec7ec6f87353e9c3ff916c3",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
