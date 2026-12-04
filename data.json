@@ -33057,9 +33057,36 @@
         }
       ],
       "good_deal": false
+    },
+    "Football Finery:15073529659768": {
+      "id": "Football Finery:15073529659768",
+      "source": "Football Finery",
+      "title": "2002/04 Portugal Home Football Shirt (L) Nike #11 C. Ronaldo",
+      "url": "https://www.footballfinery.co.uk/products/2002-04-portugal-home-football-shirt-l-nike-11-c-ronaldo-ff308281",
+      "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/25535.jpg?v=1793877722",
+      "price": 140.0,
+      "currency": "£",
+      "available": true,
+      "club": "Portugal",
+      "year": 2002,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 66,
+      "tier": "B",
+      "desc": "Portugal · 2002 · Domicile.",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 140.0
+        }
+      ],
+      "good_deal": false
     }
   },
-  "updated": "2026-12-04 07:02",
+  "updated": "2026-12-04 15:58",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33070,12 +33097,12 @@
       "last_checked": "2026-12-04"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "04e11539eca5f87cba726034a5b3320412ce8d5d",
+      "sig": "8d6bb12f24372d5718316d85891bbee3c2e9ab8c",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-02",
-      "last_checked": "2026-12-03"
+      "last_change": "2026-12-04",
+      "last_checked": "2026-12-04"
     },
     "Icons.com (CR7)": {
       "sig": "bd5e03a1015b5064cb92e889ba084c345f116349",
@@ -33110,11 +33137,11 @@
       "last_checked": "2026-12-04"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "fec8c1b26cb822698b2860419b0b92293fe3474e",
-      "count": 0,
+      "sig": "21ace39077eca190eda1c31dc17f1de22fbe315c",
+      "count": 3,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-03",
+      "last_change": "2026-12-04",
       "last_checked": "2026-12-04"
     }
   }
