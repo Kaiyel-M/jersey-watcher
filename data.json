@@ -29679,7 +29679,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/REAL_MADRID_2014-15_HOME_SHIRT_-_RONALDO_7.png?v=1771490956",
       "price": 200.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Real Madrid",
       "year": 2014,
       "home_away": "Domicile",
@@ -29689,7 +29689,7 @@
       "tier": "B",
       "desc": "Real Madrid · 2014 · Domicile.",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-12-05",
       "history": [
         {
           "date": "2026-10-02",
@@ -29957,7 +29957,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/200406-manchester-united-home-football-shirt-l-nike-7-ronaldo-ff307629-8646749.jpg?v=1791580638",
       "price": 120.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2004,
       "home_away": "Domicile",
@@ -33113,7 +33113,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-12-05 03:58",
+  "updated": "2026-12-05 12:49",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33124,11 +33124,11 @@
       "last_checked": "2026-12-05"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "a0c769c1eb3f8308227e4ca5c4e890b6d4893ffc",
+      "sig": "c736defa6092bb8b9195eb3d417f1a4df5758e3c",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-04",
+      "last_change": "2026-12-05",
       "last_checked": "2026-12-05"
     },
     "Icons.com (CR7)": {
