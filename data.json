@@ -30123,7 +30123,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201920-juventus-ronaldo-7-home-shirt-m-adidas-ss07trll-cult-kits-6051230.jpg?v=1791996319",
       "price": 69.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -33113,7 +33113,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-12-05 12:49",
+  "updated": "2026-12-05 20:58",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33124,7 +33124,7 @@
       "last_checked": "2026-12-05"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "c736defa6092bb8b9195eb3d417f1a4df5758e3c",
+      "sig": "d147ca3a287ffdb7178eb8dc6ce9d806ad04d134",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
