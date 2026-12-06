@@ -32634,7 +32634,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_3993-Photoroom.jpg?v=1795029889",
       "price": 109.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2018,
       "home_away": "Domicile",
@@ -32769,7 +32769,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_4190-Photoroom.jpg?v=1795461127",
       "price": 99.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -33113,7 +33113,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-12-06 02:00",
+  "updated": "2026-12-06 09:56",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33124,11 +33124,11 @@
       "last_checked": "2026-12-06"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "d147ca3a287ffdb7178eb8dc6ce9d806ad04d134",
+      "sig": "d0e672754a7a3008e3eb0f0b10157ff5f78e5628",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-05",
+      "last_change": "2026-12-06",
       "last_checked": "2026-12-06"
     },
     "Icons.com (CR7)": {
