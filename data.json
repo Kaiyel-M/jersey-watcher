@@ -33111,9 +33111,144 @@
         }
       ],
       "good_deal": false
+    },
+    "Cult Kits:16232338850174": {
+      "id": "Cult Kits:16232338850174",
+      "source": "Cult Kits",
+      "title": "2017/18 Real Madrid Ronaldo #7 UCL Home Shirt (M) Adidas",
+      "url": "https://cultkits.com/products/2017-18-real-madrid-ronaldo-7-ucl-home-shirt-m-adidas-sku-6togdrgo",
+      "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/IMG_0028_453df00b-0c01-4a46-9f6c-16bf27589e6f.jpg?v=1796395939",
+      "price": 124.99,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2017,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 78,
+      "tier": "A",
+      "desc": "Real Madrid · 2017 · Domicile. Dernière saison, 3e C1 d'affilée.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 124.99
+        }
+      ],
+      "good_deal": true
+    },
+    "Authentic Football Club:16463958475087": {
+      "id": "Authentic Football Club:16463958475087",
+      "source": "Authentic Football Club",
+      "title": "2022-23 MANCHESTER UNITED THIRD SHIRT RONALDO #7 XL",
+      "url": "https://authenticfootballclub.com/products/2022-23-manchester-united-third-shirt-ronaldo-7-xl-2",
+      "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_4854-Photoroom.jpg?v=1796064392",
+      "price": 99.95,
+      "currency": "€",
+      "available": true,
+      "club": "Manchester United",
+      "year": 2022,
+      "home_away": "Third",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 64,
+      "tier": "B",
+      "desc": "Manchester United · 2022 · Third.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 99.95
+        }
+      ],
+      "good_deal": false
+    },
+    "Authentic Football Club:16483375022415": {
+      "id": "Authentic Football Club:16483375022415",
+      "source": "Authentic Football Club",
+      "title": "2004-06 MANCHESTER UNITED HOME SHIRT RONALDO #7 XL",
+      "url": "https://authenticfootballclub.com/products/2004-06-manchester-united-home-shirt-ronaldo-7-xl-1",
+      "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_4734-Photoroom.jpg?v=1796033833",
+      "price": 249.95,
+      "currency": "€",
+      "available": true,
+      "club": "Manchester United",
+      "year": 2004,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 80,
+      "tier": "A",
+      "desc": "Manchester United · 2004 · Domicile.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 249.95
+        }
+      ],
+      "good_deal": false
+    },
+    "Authentic Football Club:16463884091727": {
+      "id": "Authentic Football Club:16463884091727",
+      "source": "Authentic Football Club",
+      "title": "2019-20 JUVENTUS HOME SHIRT RONALDO #7 M",
+      "url": "https://authenticfootballclub.com/products/2019-20-juventus-home-shirt-ronaldo-7-m-9",
+      "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_5095-Photoroom.jpg?v=1796125657",
+      "price": 89.95,
+      "currency": "€",
+      "available": true,
+      "club": "Juventus",
+      "year": 2019,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 63,
+      "tier": "B",
+      "desc": "Juventus · 2019 · Domicile.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 89.95
+        }
+      ],
+      "good_deal": true
+    },
+    "Authentic Football Club:16483647095119": {
+      "id": "Authentic Football Club:16483647095119",
+      "source": "Authentic Football Club",
+      "title": "2019-20 JUVENTUS HOME SHIRT RONALDO #7 M",
+      "url": "https://authenticfootballclub.com/products/2019-20-juventus-home-shirt-ronaldo-7-m-10",
+      "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_5079-Photoroom.jpg?v=1796125648",
+      "price": 79.95,
+      "currency": "€",
+      "available": true,
+      "club": "Juventus",
+      "year": 2019,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 63,
+      "tier": "B",
+      "desc": "Juventus · 2019 · Domicile.",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 79.95
+        }
+      ],
+      "good_deal": true
     }
   },
-  "updated": "2026-12-06 09:56",
+  "updated": "2026-12-06 18:22",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33124,7 +33259,7 @@
       "last_checked": "2026-12-06"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "d0e672754a7a3008e3eb0f0b10157ff5f78e5628",
+      "sig": "d00bf294e6da91e434c7541f1950f4a23a182699",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
