@@ -33246,9 +33246,63 @@
         }
       ],
       "good_deal": true
+    },
+    "Cult Kits:16238216577406": {
+      "id": "Cult Kits:16238216577406",
+      "source": "Cult Kits",
+      "title": "2013/14 Real Madrid Ronaldo #7 Home Shirt (S) Adidas",
+      "url": "https://cultkits.com/products/2013-14-real-madrid-ronaldo-7-home-shirt-s-adidas-sku-hdd6jzpo",
+      "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/IMG_0002_d2298121-5dc0-4366-a162-72974a5ec298.jpg?v=1796655970",
+      "price": 69.99,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2013,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 78,
+      "tier": "A",
+      "desc": "Real Madrid · 2013 · Domicile. La Décima.",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 69.99
+        }
+      ],
+      "good_deal": true
+    },
+    "Cult Kits:16238216315262": {
+      "id": "Cult Kits:16238216315262",
+      "source": "Cult Kits",
+      "title": "2012/13 Real Madrid Ronaldo #7 Away Shirt (M) Adidas",
+      "url": "https://cultkits.com/products/2012-13-real-madrid-ronaldo-7-away-shirt-m-adidas-sku-61o54ygz",
+      "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/IMG_0008_9e77f947-abbd-4a80-a4b5-25530e9c0425.jpg?v=1796655899",
+      "price": 99.99,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2012,
+      "home_away": "Extérieur",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 78,
+      "tier": "A",
+      "desc": "Real Madrid · 2012 · Extérieur.",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 99.99
+        }
+      ],
+      "good_deal": true
     }
   },
-  "updated": "2026-12-07 08:52",
+  "updated": "2026-12-07 22:12",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33259,7 +33313,7 @@
       "last_checked": "2026-12-07"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "fb9caa2c8008ca024b6401b1f7bc7fede8da3ed8",
+      "sig": "97cf55561ad214e8f54a8614370357263695f78e",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
