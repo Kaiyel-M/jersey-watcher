@@ -29028,7 +29028,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/B572F480-B445-4A6D-8B76-FB6825B2BB69.jpg?v=1789492738",
       "price": 99.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2022,
       "home_away": "Third",
@@ -33248,7 +33248,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-07 00:35",
+  "updated": "2026-12-07 08:52",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33259,7 +33259,7 @@
       "last_checked": "2026-12-07"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "2346bdf813906068d3924705bd16bf11b21df4d1",
+      "sig": "fb9caa2c8008ca024b6401b1f7bc7fede8da3ed8",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
