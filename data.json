@@ -33300,9 +33300,36 @@
         }
       ],
       "good_deal": true
+    },
+    "The Soccer Archive:10745513181471": {
+      "id": "The Soccer Archive:10745513181471",
+      "source": "The Soccer Archive",
+      "title": "REAL MADRID 2010-11 AWAY SHIRT - RONALDO 7 - 8/10",
+      "url": "https://thesoccerarchive.com/products/real-madrid-2010-11-away-shirt-ronaldo-7-8-10",
+      "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/LRONALDO_855b4205-bab0-41c9-b049-269614cc9e72.png?v=1796640024",
+      "price": 180.0,
+      "currency": "$",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2010,
+      "home_away": "Extérieur",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 78,
+      "tier": "A",
+      "desc": "Real Madrid · 2010 · Extérieur.",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "price": 180.0
+        }
+      ],
+      "good_deal": false
     }
   },
-  "updated": "2026-12-08 07:43",
+  "updated": "2026-12-08 19:50",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33313,12 +33340,12 @@
       "last_checked": "2026-12-08"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "97cf55561ad214e8f54a8614370357263695f78e",
+      "sig": "23bccb9def6495476a68ac61098d410970c42fd1",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-07",
-      "last_checked": "2026-12-07"
+      "last_change": "2026-12-08",
+      "last_checked": "2026-12-08"
     },
     "Icons.com (CR7)": {
       "sig": "bd5e03a1015b5064cb92e889ba084c345f116349",
