@@ -30825,7 +30825,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0248/8870/5077/files/2004-06ManchesterUnitedNikeHomeShirtRonaldo_7MintM3.jpg?v=1792501923",
       "price": 225.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2004,
       "home_away": "Domicile",
@@ -31203,7 +31203,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201617-real-madrid-ronaldo-7-third-shirt-m-adidas-m0zxidwr-cult-kits-7318210.jpg?v=1792959793",
       "price": 199.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2016,
       "home_away": "Third",
@@ -31527,7 +31527,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0248/8870/5077/files/2021-22ManchesterUnitedadidasThirdShirtRonaldo_7L00_b82dbbd1-d27b-4bf5-a7bc-da2220322859.jpg?v=1793622818",
       "price": 98.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2021,
       "home_away": "Third",
@@ -32229,7 +32229,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0248/8870/5077/files/325T13506174375364625.jpg?v=1794847074",
       "price": 175.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2005,
       "home_away": "Extérieur",
@@ -32985,7 +32985,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0248/8870/5077/files/2006-07ManchesterUnitedNikeCLHomeShirtRonaldo_7.jpg?v=1796045915",
       "price": 198.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2006,
       "home_away": "Domicile",
@@ -33066,7 +33066,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/200204-portugal-home-football-shirt-l-nike-11-c-ronaldo-ff308281-7435797.jpg?v=1796407035",
       "price": 140.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Portugal",
       "year": 2002,
       "home_away": "Domicile",
@@ -33120,7 +33120,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201718-real-madrid-ronaldo-7-ucl-home-shirt-m-adidas-sku-6togdrgo-cult-kits-5287503.jpg?v=1796596344",
       "price": 124.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2017,
       "home_away": "Domicile",
@@ -33174,7 +33174,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_4734-Photoroom.jpg?v=1796033833",
       "price": 249.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2004,
       "home_away": "Domicile",
@@ -33201,7 +33201,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_5095-Photoroom.jpg?v=1796125657",
       "price": 89.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -33327,9 +33327,117 @@
         }
       ],
       "good_deal": false
+    },
+    "Cult Kits:16241998659966": {
+      "id": "Cult Kits:16241998659966",
+      "source": "Cult Kits",
+      "title": "2013/14 Real Madrid Ronaldo #7 L/S Home Shirt (M) Adidas",
+      "url": "https://cultkits.com/products/2013-14-real-madrid-ronaldo-7-l-s-home-shirt-m-adidas-sku-wtd0uaqy",
+      "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/IMG_0006_3321ec86-6f0a-4d11-8203-985a85671f0e.jpg?v=1796824979",
+      "price": 124.99,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2013,
+      "home_away": "Domicile",
+      "sleeve": "Manches longues",
+      "version": "Rétail",
+      "rarity": 83,
+      "tier": "A",
+      "desc": "Real Madrid · 2013 · Domicile · Manches longues. La Décima.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 124.99
+        }
+      ],
+      "good_deal": false
+    },
+    "Vintage Football Shirts:10955077910875": {
+      "id": "Vintage Football Shirts:10955077910875",
+      "source": "Vintage Football Shirts",
+      "title": "2026-27 Portugal Puma Home Shirt Ronaldo #7 *Mint*",
+      "url": "https://www.vintagefootballshirts.com/products/2026-25-portugal-puma-home-shirt-ronaldo-7",
+      "image": "https://cdn.shopify.com/s/files/1/0823/7986/6459/files/2026-27PortugalPumaHomeShirtRonaldo_7Mint2.jpg?v=1796825740",
+      "price": 75.0,
+      "currency": "£",
+      "available": true,
+      "club": "Portugal",
+      "year": 2026,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 74,
+      "tier": "B",
+      "desc": "Portugal · 2026 · Domicile. 1er maillot Puma en Mondial, sans doute son dernier tournoi.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 75.0
+        }
+      ],
+      "good_deal": false
+    },
+    "Vintage Football Shirts:10955058446683": {
+      "id": "Vintage Football Shirts:10955058446683",
+      "source": "Vintage Football Shirts",
+      "title": "2003-05 Manchester United Nike Away Shirt Ronaldo #7",
+      "url": "https://www.vintagefootballshirts.com/products/2003-05-manchester-united-nike-away-shirt-ronaldo-7",
+      "image": "https://cdn.shopify.com/s/files/1/0823/7986/6459/files/2003-05ManchesterUnitedNikeAwayShirtRonaldo_711.jpg?v=1796812567",
+      "price": 250.0,
+      "currency": "£",
+      "available": true,
+      "club": "Manchester United",
+      "year": 2003,
+      "home_away": "Extérieur",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 86,
+      "tier": "A",
+      "desc": "Manchester United · 2003 · Extérieur.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 250.0
+        }
+      ],
+      "good_deal": false
+    },
+    "The Soccer Archive:10748309897503": {
+      "id": "The Soccer Archive:10748309897503",
+      "source": "The Soccer Archive",
+      "title": "JUVENTUS 2020-21 AUTHENTIC HOME SHIRT - RONALDO 7 - L",
+      "url": "https://thesoccerarchive.com/products/juventus-2020-21-authentic-home-shirt-ronaldo-7-l",
+      "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/JUVENTUS_2020-21_AUTHENTIC_HOME_SHIRT_-_RONALDO_7.jpg?v=1796743023",
+      "price": 170.0,
+      "currency": "$",
+      "available": true,
+      "club": "Juventus",
+      "year": 2020,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Version joueur",
+      "rarity": 73,
+      "tier": "B",
+      "desc": "Juventus · 2020 · Domicile · Version joueur.",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "price": 170.0
+        }
+      ],
+      "good_deal": false
     }
   },
-  "updated": "2026-12-09 04:23",
+  "updated": "2026-12-09 18:19",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33340,7 +33448,7 @@
       "last_checked": "2026-12-09"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "c5191142506ff488fb52334cef65913c97673a2c",
+      "sig": "1fa5d064224db81a02782e9162860f0aa69e7c22",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
@@ -33380,11 +33488,11 @@
       "last_checked": "2026-12-09"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "21ace39077eca190eda1c31dc17f1de22fbe315c",
-      "count": 3,
+      "sig": "120d5cc5b53c37d3b9ab60dfe2e3637e290a53d1",
+      "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-04",
+      "last_change": "2026-12-09",
       "last_checked": "2026-12-09"
     }
   }
