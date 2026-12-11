@@ -18874,9 +18874,9 @@
       "title": "MANCHESTER UNITED 2004-06 HOME SHIRT - RONALDO 7 - 8/10",
       "url": "https://thesoccerarchive.com/products/manchester-united-2004-06-home-shirt-ronaldo-7-8-10",
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MANCHESTER_UNITED_2004-06_HOME_SHIRT_-_RONALDO_7.jpg?v=1762872029",
-      "price": 220.0,
+      "price": 240.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2004,
       "home_away": "Domicile",
@@ -18886,7 +18886,7 @@
       "tier": "A",
       "desc": "Manchester United · 2004 · Domicile.",
       "first_seen": "2026-07-12",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "history": [
         {
           "date": "2026-07-12",
@@ -18895,6 +18895,10 @@
         {
           "date": "2026-09-24",
           "price": 220.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 240.0
         }
       ],
       "good_deal": false
@@ -33228,7 +33232,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_5079-Photoroom.jpg?v=1796125648",
       "price": 79.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -33489,9 +33493,36 @@
         }
       ],
       "good_deal": false
+    },
+    "The Soccer Archive:10753513128223": {
+      "id": "The Soccer Archive:10753513128223",
+      "source": "The Soccer Archive",
+      "title": "PORTUGAL 2014-16 HOME SHIRT - RONALDO 7 - 8/10",
+      "url": "https://thesoccerarchive.com/products/portugal-2014-16-home-shirt-ronaldo-7-8-10",
+      "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/PORTUGAL_2014-16_HOME_SHIRT_-_RONALDO_7.png?v=1796914517",
+      "price": 170.0,
+      "currency": "$",
+      "available": true,
+      "club": "Portugal",
+      "year": 2014,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 66,
+      "tier": "B",
+      "desc": "Portugal · 2014 · Domicile.",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 170.0
+        }
+      ],
+      "good_deal": false
     }
   },
-  "updated": "2026-12-11 00:38",
+  "updated": "2026-12-11 15:43",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33502,7 +33533,7 @@
       "last_checked": "2026-12-11"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "07a53ec5f1a36a2d7db873d030c3600af1cf5242",
+      "sig": "807852f6b14e0b9154a9b76cf27bab9848bd970a",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
@@ -33542,11 +33573,11 @@
       "last_checked": "2026-12-11"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "120d5cc5b53c37d3b9ab60dfe2e3637e290a53d1",
+      "sig": "0b2b2382520eb5cf0de7e1735ad9e8c51971fcc6",
       "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-09",
+      "last_change": "2026-12-11",
       "last_checked": "2026-12-11"
     }
   }
