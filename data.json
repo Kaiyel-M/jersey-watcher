@@ -33313,7 +33313,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/LRONALDO_855b4205-bab0-41c9-b049-269614cc9e72.png?v=1796640024",
       "price": 180.0,
       "currency": "$",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2010,
       "home_away": "Extérieur",
@@ -33522,7 +33522,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-12-12 07:54",
+  "updated": "2026-12-12 23:26",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -33533,7 +33533,7 @@
       "last_checked": "2026-12-12"
     },
     "Classic Football Shirts (CR7)": {
-      "sig": "e9719f2c1a0dd59aa5f8f65a10836e0e846a2938",
+      "sig": "0cc61e54624ff29db77d9d6b7b424abb2d52327c",
       "count": 30,
       "url": "https://www.classicfootballshirts.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
