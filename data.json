@@ -24443,7 +24443,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MANCHESTER_UNITED_2022-23_HOME_SHIRT_-_RONALDO_7.png?v=1763549083",
       "price": 80.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2022,
       "home_away": "Domicile",
@@ -24453,7 +24453,7 @@
       "tier": "C",
       "desc": "Manchester United · 2022 · Domicile.",
       "first_seen": "2026-07-14",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-07-14",
@@ -25651,7 +25651,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/LRONALDO_356a432c-252a-4861-a810-967b5e3090d0.jpg?v=1744633207",
       "price": 80.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2021,
       "home_away": "Domicile",
@@ -25661,7 +25661,7 @@
       "tier": "C",
       "desc": "Manchester United · 2021 · Domicile.",
       "first_seen": "2026-07-31",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-16",
       "history": [
         {
           "date": "2026-07-31",
@@ -30424,7 +30424,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0823/7986/6459/files/2021-22-manchester-united-adid-66587-1.jpg?v=1730199112",
       "price": 90.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2021,
       "home_away": "Domicile",
@@ -31589,7 +31589,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/AF65DD43-04EC-4C38-99C2-3037920DD586.jpg?v=1793653923",
       "price": 109.95,
       "currency": "€",
-      "available": false,
+      "available": true,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -33985,7 +33985,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-16 06:18",
+  "updated": "2026-12-16 17:18",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34036,11 +34036,11 @@
       "last_checked": "2026-12-16"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "4fd8f426dc7763cd187866fd461bef4e4c5d1f42",
-      "count": 0,
+      "sig": "4bd4a6068467efa6b2e5e553409eb3aabdb8d685",
+      "count": 3,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-12",
+      "last_change": "2026-12-16",
       "last_checked": "2026-12-16"
     }
   }
