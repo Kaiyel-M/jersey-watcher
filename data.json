@@ -31261,7 +31261,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201819-juventus-ronaldo-7-third-shirt-xl-adidas-iiz41a19-cult-kits-9746063.jpg?v=1793138855",
       "price": 99.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2018,
       "home_away": "Third",
@@ -31315,7 +31315,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MRONALDOPL.png?v=1744885994",
       "price": 240.0,
       "currency": "$",
-      "available": true,
+      "available": false,
       "club": "Manchester United",
       "year": 2003,
       "home_away": "Extérieur",
@@ -33983,9 +33983,36 @@
         }
       ],
       "good_deal": true
+    },
+    "Classic11:15477935505626": {
+      "id": "Classic11:15477935505626",
+      "source": "Classic11",
+      "title": "2014/15 Portugal Home Centenary Football Shirt Ronaldo #7 (L)",
+      "url": "https://classic11.com/products/2014-15-portugal-home-centenary-football-shirt-ronaldo-7-l",
+      "image": "https://cdn.shopify.com/s/files/1/0188/0122/files/IMG_20261217_105806.jpg?v=1797505639",
+      "price": 129.95,
+      "currency": "£",
+      "available": true,
+      "club": "Portugal",
+      "year": 2014,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 66,
+      "tier": "B",
+      "desc": "Portugal · 2014 · Domicile.",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "price": 129.95
+        }
+      ],
+      "good_deal": true
     }
   },
-  "updated": "2026-12-17 10:27",
+  "updated": "2026-12-17 16:53",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
