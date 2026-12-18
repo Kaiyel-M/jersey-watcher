@@ -27223,7 +27223,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MRONALDO_f2bbf414-b173-4b48-9e8c-e41a41bdc48c.png?v=1745507988",
       "price": 80.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2022,
       "home_away": "Extérieur",
@@ -27233,7 +27233,7 @@
       "tier": "B",
       "desc": "Manchester United · 2022 · Extérieur.",
       "first_seen": "2026-08-26",
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-18",
       "history": [
         {
           "date": "2026-08-26",
@@ -31315,7 +31315,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MRONALDOPL.png?v=1744885994",
       "price": 240.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2003,
       "home_away": "Extérieur",
@@ -31325,7 +31325,7 @@
       "tier": "A",
       "desc": "Manchester United · 2003 · Extérieur.",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "history": [
         {
           "date": "2026-10-27",
@@ -34012,7 +34012,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-18 10:01",
+  "updated": "2026-12-18 16:05",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34031,11 +34031,11 @@
       "last_checked": "2026-12-14"
     },
     "Icons.com (CR7)": {
-      "sig": "2d3b12f8655ef41a98b6f2cfd825fb53056a12b1",
+      "sig": "739c5c83a79d5d3abdc3b36513a4c16838a1b792",
       "count": 167,
       "url": "https://www.icons.com/players/cristiano-ronaldo.html",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-10",
+      "last_change": "2026-12-18",
       "last_checked": "2026-12-18"
     },
     "A1 Sporting Memorabilia (CR7)": {
