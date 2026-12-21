@@ -33425,7 +33425,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/JUVENTUS_2020-21_AUTHENTIC_HOME_SHIRT_-_RONALDO_7.jpg?v=1796743023",
       "price": 170.0,
       "currency": "$",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2020,
       "home_away": "Domicile",
@@ -34201,7 +34201,7 @@
       "good_deal": false
     }
   },
-  "updated": "2026-12-21 17:19",
+  "updated": "2026-12-21 23:38",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
