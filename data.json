@@ -34181,7 +34181,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_6213-Photoroom.jpg?v=1797359859",
       "price": 99.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -34199,9 +34199,36 @@
         }
       ],
       "good_deal": false
+    },
+    "Football Finery:15073529299320": {
+      "id": "Football Finery:15073529299320",
+      "source": "Football Finery",
+      "title": "2010/11 Real Madrid Home Football Shirt (XL) Adidas #7 Ronaldo",
+      "url": "https://www.footballfinery.co.uk/products/2010-11-real-madrid-home-football-shirt-xl-adidas-7-ronaldo-ff308099",
+      "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/26708.jpg?v=1794499765",
+      "price": 110.0,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2010,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 72,
+      "tier": "B",
+      "desc": "Real Madrid · 2010 · Domicile.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 110.0
+        }
+      ],
+      "good_deal": true
     }
   },
-  "updated": "2026-12-22 04:08",
+  "updated": "2026-12-22 11:38",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34236,11 +34263,11 @@
       "last_checked": "2026-12-13"
     },
     "classic-shirts.com (CR7)": {
-      "sig": "90d8952e785dfd26d65c9de0c8bbe21552495fde",
-      "count": 310,
+      "sig": "4a25f411d81438e8fd640756eeaf022dcc0c3bae",
+      "count": 311,
       "url": "https://classic-shirts.com/search.php?text=cristiano+ronaldo",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-11",
+      "last_change": "2026-12-22",
       "last_checked": "2026-12-22"
     },
     "Footuni Japan (CR7)": {
