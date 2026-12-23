@@ -31944,7 +31944,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/IMG_0014_bb1364f9-eac4-4c34-9937-4a197c1bd5e4.jpg?v=1794217979",
       "price": 99.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -34232,7 +34232,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-23 17:31",
+  "updated": "2026-12-23 22:07",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34283,7 +34283,7 @@
       "last_checked": "2026-12-23"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "67db4abaac8a8b251a14d6af17984694a90fa1ef",
+      "sig": "ddb44c3939d08ae69379cc3ce720c941fc1854a6",
       "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
