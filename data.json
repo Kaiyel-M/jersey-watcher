@@ -28112,7 +28112,7 @@
       "title": "MANCHESTER UNITED 2022-23 HOME SHIRT - RONALDO 7 - KIDS L",
       "url": "https://thesoccerarchive.com/products/manchester-united-2022-23-home-shirt-ronaldo-7-kids-l",
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/100_720.png?v=1772194702",
-      "price": 60.0,
+      "price": 70.0,
       "currency": "$",
       "available": true,
       "club": "Manchester United",
@@ -28129,6 +28129,10 @@
         {
           "date": "2026-09-09",
           "price": 60.0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 70.0
         }
       ],
       "good_deal": true
@@ -30478,7 +30482,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201920-juventus-ronaldo-7-home-shirt-s-adidas-vw98w68q-cult-kits-2588129.jpg?v=1792375461",
       "price": 89.99,
       "currency": "£",
-      "available": false,
+      "available": true,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -30488,7 +30492,7 @@
       "tier": "B",
       "desc": "Juventus · 2019 · Domicile.",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "date": "2026-10-16",
@@ -32453,7 +32457,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/201213-real-madrid-ronaldo-7-home-shirt-l-adidas-sku-43j90g9i-cult-kits-6308715.jpg?v=1795345834",
       "price": 124.99,
       "currency": "£",
-      "available": false,
+      "available": true,
       "club": "Real Madrid",
       "year": 2012,
       "home_away": "Domicile",
@@ -32463,7 +32467,7 @@
       "tier": "B",
       "desc": "Real Madrid · 2012 · Domicile.",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-23",
       "history": [
         {
           "date": "2026-11-21",
@@ -34228,7 +34232,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-23 10:22",
+  "updated": "2026-12-23 17:31",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34279,11 +34283,11 @@
       "last_checked": "2026-12-23"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "4bd4a6068467efa6b2e5e553409eb3aabdb8d685",
-      "count": 3,
+      "sig": "67db4abaac8a8b251a14d6af17984694a90fa1ef",
+      "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-16",
+      "last_change": "2026-12-23",
       "last_checked": "2026-12-23"
     }
   }
