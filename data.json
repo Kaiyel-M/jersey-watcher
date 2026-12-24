@@ -258,7 +258,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0550/9349/3954/files/Cristiano-Ronaldo-2002-debut-sporting-lisbon-rookie-shirt.jpg?v=1727188801",
       "price": 700.0,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Sporting CP",
       "year": 2002,
       "home_away": "Domicile",
@@ -33676,7 +33676,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/library-87C9BDA0-C177-4EBF-8CBF-9043B86F3F2A-L0-001.jpg?v=1796820366",
       "price": 139.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2015,
       "home_away": "Domicile",
@@ -34236,7 +34236,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-24 16:32",
+  "updated": "2026-12-24 21:27",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
