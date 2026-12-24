@@ -18909,9 +18909,9 @@
       "title": "MANCHESTER UNITED 2006-07 HOME SHIRT - RONALDO 7 - 8/10",
       "url": "https://thesoccerarchive.com/products/manchester-united-2006-07-home-shirt-ronaldo-7-8-11",
       "image": "https://cdn.shopify.com/s/files/1/0709/3508/5343/files/MANCHESTER_UNITED_2006-07_HOME_SHIRT_-_RONALDO.jpg?v=1767018703",
-      "price": 180.0,
+      "price": 200.0,
       "currency": "$",
-      "available": false,
+      "available": true,
       "club": "Manchester United",
       "year": 2006,
       "home_away": "Domicile",
@@ -18921,11 +18921,15 @@
       "tier": "A",
       "desc": "Manchester United · 2006 · Domicile.",
       "first_seen": "2026-07-12",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-24",
       "history": [
         {
           "date": "2026-07-12",
           "price": 180.0
+        },
+        {
+          "date": "2026-12-24",
+          "price": 200.0
         }
       ],
       "good_deal": false
@@ -34232,7 +34236,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-24 09:17",
+  "updated": "2026-12-24 16:32",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34267,11 +34271,11 @@
       "last_checked": "2026-12-13"
     },
     "classic-shirts.com (CR7)": {
-      "sig": "4a25f411d81438e8fd640756eeaf022dcc0c3bae",
-      "count": 311,
+      "sig": "d458eaf28410439bc6b8994b6b77a89c4d14e02a",
+      "count": 310,
       "url": "https://classic-shirts.com/search.php?text=cristiano+ronaldo",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-22",
+      "last_change": "2026-12-24",
       "last_checked": "2026-12-24"
     },
     "Footuni Japan (CR7)": {
@@ -34283,11 +34287,11 @@
       "last_checked": "2026-12-24"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "ddb44c3939d08ae69379cc3ce720c941fc1854a6",
+      "sig": "cbedb38dfb60a1bc017ddd3d50d13b9ead8789c7",
       "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-23",
+      "last_change": "2026-12-24",
       "last_checked": "2026-12-24"
     }
   }
