@@ -22378,7 +22378,7 @@
       "title": "Cristiano Ronaldo 7 Real Madrid 2017-2018 Home Signed Soccer Shirt | La Decimotercera",
       "url": "https://walkouts.com/products/cristiano-ronaldo-7-real-madrid-2017-2018-home-signed-soccer-shirt-la-decimotercera",
       "image": "https://cdn.shopify.com/s/files/1/0849/3721/2232/files/Cristiano-Ronaldo-7-Real-Madrid-Home-Frame_20ff0f68-91ee-48b1-a4f2-eee3eae865c3.webp?v=1758959725",
-      "price": 995.0,
+      "price": 0.0,
       "currency": "£",
       "available": false,
       "club": "Real Madrid",
@@ -22399,6 +22399,10 @@
         {
           "date": "2026-11-01",
           "price": 995.0
+        },
+        {
+          "date": "2026-12-25",
+          "price": 0.0
         }
       ],
       "good_deal": false
@@ -34236,7 +34240,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-25 08:14",
+  "updated": "2026-12-25 15:44",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
