@@ -33788,7 +33788,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/library-B4F1DC69-C435-4761-9C8D-6DDDFF3E0497-L0-001.jpg?v=1796820362",
       "price": 169.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Real Madrid",
       "year": 2017,
       "home_away": "Domicile",
@@ -34517,7 +34517,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_6818-Photoroom.jpg?v=1797966285",
       "price": 99.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Domicile",
@@ -34564,7 +34564,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-28 02:28",
+  "updated": "2026-12-28 10:16",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
