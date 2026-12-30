@@ -26010,7 +26010,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0622/3691/7987/files/202021-juventus-ronaldo-7-away-shirt-m-adidas-cult-kits-5553519.jpg?v=1785858621",
       "price": 149.99,
       "currency": "£",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2020,
       "home_away": "Extérieur",
@@ -34645,7 +34645,7 @@
       "good_deal": true
     }
   },
-  "updated": "2026-12-30 12:12",
+  "updated": "2026-12-30 19:32",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
@@ -34696,11 +34696,11 @@
       "last_checked": "2026-12-30"
     },
     "MatchWornShirt (Portugal)": {
-      "sig": "102b94fdd27eea83bfaa201083acdf06de431c94",
-      "count": 3,
+      "sig": "5a3195a4b28f3e138aae64fdd1a74b087082e6c8",
+      "count": 0,
       "url": "https://mws.com/category/portugal",
       "first_seen": "2026-07-12",
-      "last_change": "2026-12-29",
+      "last_change": "2026-12-30",
       "last_checked": "2026-12-30"
     }
   }
