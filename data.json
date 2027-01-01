@@ -34274,7 +34274,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_6641-Photoroom.jpg?v=1797963826",
       "price": 109.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Third",
@@ -34301,7 +34301,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/IMG_6822-Photoroom.jpg?v=1797966286",
       "price": 109.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2018,
       "home_away": "Domicile",
@@ -34643,9 +34643,63 @@
         }
       ],
       "good_deal": true
+    },
+    "Football Finery:15080908947832": {
+      "id": "Football Finery:15080908947832",
+      "source": "Football Finery",
+      "title": "2019/20 Juventus Home Football Shirt (XL) Adidas #7 Ronaldo (Player Version)",
+      "url": "https://www.footballfinery.co.uk/products/2019-20-juventus-home-football-shirt-xl-adidas-7-ronaldo-player-version-ff308943",
+      "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/201920-juventus-home-football-shirt-xl-adidas-7-ronaldo-player-version-ff308943-7612308.jpg?v=1798812203",
+      "price": 110.0,
+      "currency": "£",
+      "available": true,
+      "club": "Juventus",
+      "year": 2019,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Version joueur",
+      "rarity": 73,
+      "tier": "B",
+      "desc": "Juventus · 2019 · Domicile · Version joueur.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 110.0
+        }
+      ],
+      "good_deal": false
+    },
+    "Football Finery:15080908685688": {
+      "id": "Football Finery:15080908685688",
+      "source": "Football Finery",
+      "title": "2016/17 Real Madrid Home Football Shirt (L) Adidas #7 Ronaldo",
+      "url": "https://www.footballfinery.co.uk/products/2016-17-real-madrid-home-football-shirt-l-adidas-7-ronaldo-ff308936",
+      "image": "https://cdn.shopify.com/s/files/1/0681/3076/7126/files/201617-real-madrid-home-football-shirt-l-adidas-7-ronaldo-ff308936-6348476.jpg?v=1798812205",
+      "price": 120.0,
+      "currency": "£",
+      "available": true,
+      "club": "Real Madrid",
+      "year": 2016,
+      "home_away": "Domicile",
+      "sleeve": "",
+      "version": "Rétail",
+      "rarity": 68,
+      "tier": "B",
+      "desc": "Real Madrid · 2016 · Domicile.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 120.0
+        }
+      ],
+      "good_deal": false
     }
   },
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-01 22:57",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
