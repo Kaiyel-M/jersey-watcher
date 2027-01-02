@@ -33896,7 +33896,7 @@
       "image": "https://cdn.shopify.com/s/files/1/0834/0042/5807/files/library-F3D07EF2-69DD-4027-B329-65490C7B6D95-L0-001.jpg?v=1796816860",
       "price": 89.95,
       "currency": "€",
-      "available": true,
+      "available": false,
       "club": "Juventus",
       "year": 2019,
       "home_away": "Third",
@@ -34699,7 +34699,7 @@
       "good_deal": false
     }
   },
-  "updated": "2027-01-02 03:00",
+  "updated": "2027-01-02 09:54",
   "pages_state": {
     "Top Vintage (CR7)": {
       "sig": "04be1e27b7db5e0845643a4e84850e409620e182",
